@@ -37,5 +37,6 @@ A curated list of open-source tools for mechanical/industrial engineering and de
 
 ## Analysis & Notebook Tools
 * [HandCalcs](https://github.com/connorferster/handcalcs)
+* [SigmaExacta] (https://github.com/Gibraltar1974/SigmaExacta)
 
 
